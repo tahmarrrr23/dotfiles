@@ -5,9 +5,9 @@
       "if": {
         "device": {
           "category": "mouse",
-          "productID": "0xa882",
-          "productName": "WLMOUSE 1K RECEIVER",
-          "serialNumber": "82126539",
+          "productID": "0xa856",
+          "productName": "WLMOUSE BEAST X V2 8K RECEIVER",
+          "serialNumber": "59DF604E77B28E00",
           "vendorID": "0x36a7"
         }
       },
