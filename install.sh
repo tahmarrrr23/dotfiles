@@ -15,6 +15,7 @@ link_config() {
   printf "[OK] linked %s -> %s\n" "$target" "$source"
 }
 
+link_config "zsh/zshenv" "$HOME/.zshenv"
 link_config "zsh/zshrc" "$HOME/.zshrc"
 link_config "vscode/settings.json" "$HOME/Library/Application Support/Code/User/settings.json"
 link_config "sheldon" "$HOME/.config/sheldon"
