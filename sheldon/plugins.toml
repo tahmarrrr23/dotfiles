@@ -6,12 +6,6 @@ local = "~/.config/sheldon/local"
 [plugins.atuin]
 local = "~/.config/sheldon/local"
 
-[plugins.claude]
-local = "~/.config/sheldon/local"
-
-[plugins.codex]
-local = "~/.config/sheldon/local"
-
 [plugins.eza]
 local = "~/.config/sheldon/local"
 
