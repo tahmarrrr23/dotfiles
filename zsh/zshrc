@@ -6,9 +6,9 @@ alias la='ls -Gla'
 
 # hist
 unset HISTFILE
-HISTSIZE=0
+HISTSIZE=1000
 SAVEHIST=0
-fc -p /dev/null 0 0
+setopt HIST_IGNORE_DUPS HIST_IGNORE_SPACE
 
 # comp
 zmodload zsh/complist
