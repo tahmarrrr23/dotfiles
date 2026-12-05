@@ -14,6 +14,7 @@ fc -p /dev/null 0 0
 zmodload zsh/complist
 autoload -Uz compinit
 zstyle ':completion:*' menu select
+[[ -d "$XDG_CACHE_HOME/zsh" ]] || mkdir -p "$XDG_CACHE_HOME/zsh"
 compinit -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
 
 # ignition
